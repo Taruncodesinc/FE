@@ -1,0 +1,170 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Eternal Vows Theme - Love-themed colors in HSL format
+   */
+  :root {
+    /* Light Mode */
+    --background: 0 0% 98%;
+    --foreground: 280 30% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 280 30% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 280 30% 20%;
+
+    --primary: 350 85% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 50% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 90%;
+    --muted-foreground: 280 10% 50%;
+
+    --accent: 35 95% 60%;
+    --accent-foreground: 280 30% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 280 20% 85%;
+    --input: 0 0% 95%;
+    --ring: 350 85% 50%;
+
+    --radius: 0.75rem;
+
+    /* Love-themed colors */
+    --love-rose: 350 85% 50%;
+    --love-pink: 330 90% 65%;
+    --love-purple: 280 50% 45%;
+    --love-gold: 35 95% 60%;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 280 30% 20%;
+    --sidebar-primary: 350 85% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 35 95% 60%;
+    --sidebar-accent-foreground: 280 30% 20%;
+    --sidebar-border: 280 20% 85%;
+    --sidebar-ring: 350 85% 50%;
+  }
+
+  .dark {
+    --background: 280 20% 12%;
+    --foreground: 0 0% 95%;
+
+    --card: 280 20% 18%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 280 20% 18%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 350 90% 60%;
+    --primary-foreground: 280 20% 12%;
+
+    --secondary: 280 60% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 280 20% 30%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 35 95% 65%;
+    --accent-foreground: 280 30% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 280 20% 30%;
+    --input: 280 20% 25%;
+    --ring: 350 90% 60%;
+
+    /* Love-themed colors for dark mode */
+    --love-rose: 350 90% 60%;
+    --love-pink: 330 95% 70%;
+    --love-purple: 280 60% 55%;
+    --love-gold: 35 95% 65%;
+
+    /* Sidebar */
+    --sidebar-background: 280 20% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 350 90% 60%;
+    --sidebar-primary-foreground: 280 20% 12%;
+    --sidebar-accent: 35 95% 65%;
+    --sidebar-accent-foreground: 280 30% 20%;
+    --sidebar-border: 280 20% 30%;
+    --sidebar-ring: 350 90% 60%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      "Inter",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .font-playfair {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  :where(p, span, li, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
+
+@layer components {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-xl border border-white/20;
+  }
+
+  .glass-effect-dark {
+    @apply bg-black/30 backdrop-blur-xl border border-white/10;
+  }
+}
