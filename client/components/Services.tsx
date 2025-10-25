@@ -11,12 +11,6 @@ import useScrollAnimation from "@/hooks/use-scroll-animation";
 
 const services = [
   {
-    icon: Camera,
-    title: "Photography & Videography",
-    description:
-      "Professional cinematography capturing every precious moment of your special day with artistic excellence.",
-  },
-  {
     icon: Flower2,
     title: "Floral Arrangements",
     description:
