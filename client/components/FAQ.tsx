@@ -23,12 +23,6 @@ const faqs = [
       "Absolutely! We understand that every couple is unique. We offer custom quotations tailored to your specific needs and budget. We can mix and match services from different packages or create entirely bespoke solutions.",
   },
   {
-    id: 4,
-    question: "What's included in the photography services?",
-    answer:
-      "Our photography varies by package. Basic includes 4 hours of coverage, Standard includes 8 hours with videography, and Premium includes two photographers, drone coverage, and full cinematography services.",
-  },
-  {
     id: 5,
     question:
       "Do you provide catering services, or do we need a separate caterer?",
